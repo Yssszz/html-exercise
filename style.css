@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans:ital@0;1&display=swap');
+
+        tr {
+            text-align: center;
+
+        }
+
+        :root{
+            background-color: #11141b;
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+h1 {
+    font-size: 40px;
+    color: #ffffff;
+    background-color: #88da20;
+    width: fit-content;
+    margin: auto;
+    
+}
+
+
+        body {
+            color: aliceblue;
+            font-family: "Alumni Sans", sans-serif;
+            font-weight: 400px;
+        }
+
+        h2{
+            width: fit-content;    
+            margin-left: auto;     
+            margin-right: auto;
+            text-align: center;
+            background-color: #ceda20;
+        }
+
+        tbody {
+            background-color: aliceblue;
+            color: #000;
+        }
+
+        tfoot {
+            background-color: aquamarine;
+        }
+
+        button {
+            text-align: center;
+            background-color: rgba(48, 23, 189, 0.548);
+        }
+        
+        #first {
+            color: #88da20;
+            font-size: 40px;
+            margin: 5px;
+        }
